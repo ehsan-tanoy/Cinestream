@@ -1594,7 +1594,7 @@ padding: 18px 17px 16px 17px;
 .movie-skeleton {
   display: grid;
   min-width: 100%;
-  grid-template-columns: repeat(2, 158.5px);
+  grid-template-columns: repeat(2, 171px);
   gap: 15px;
   backgroun: blue;
 }
